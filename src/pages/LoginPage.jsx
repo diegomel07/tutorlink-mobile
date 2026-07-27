@@ -69,7 +69,7 @@ export default function LoginPage() {
             style={styles.input}
             value={password}
             onChangeText={setPassword}
-            placeholder="clave secreta"
+            placeholder="••••••••"
             placeholderTextColor={colors.inkSoft}
             secureTextEntry
           />
